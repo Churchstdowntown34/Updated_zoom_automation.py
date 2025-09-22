@@ -1,0 +1,448 @@
+2025-03-05 22:22:12,294 - INFO - Zoom Meeting Scheduler is running...
+2025-03-05 22:22:12,294 - DEBUG - Scheduling meetings for Wednesday: {'link': 'https://zoom.us/j/96398049475', 'join_time': '09:00', 'break_start': '12:00', 'break_end': '13:00', 'leave_time': '15:45'}
+2025-03-05 22:22:12,294 - INFO - Scheduled all Zoom actions for Wednesday
+2025-03-06 09:00:00,796 - DEBUG - Running job Job(interval=1, unit=days, do=join_meeting, args=('https://zoom.us/j/96398049475',), kwargs={})
+2025-03-06 09:00:00,797 - INFO - Attempting to join meeting at 09:00 with link: https://zoom.us/j/96398049475
+2025-03-06 09:00:00,797 - DEBUG - Opening Google Chrome...
+2025-03-06 09:00:15,940 - DEBUG - Waiting for Zoom to open...
+2025-03-06 09:00:15,977 - DEBUG - Zoom is running.
+2025-03-06 09:00:15,977 - DEBUG - Focusing on Zoom window...
+2025-03-06 09:00:18,168 - DEBUG - Locating Join button...
+2025-03-06 09:00:18,169 - ERROR - Error joining meeting: PyAutoGUI was unable to import pyscreeze. (This is likely because you're running a version of Python that Pillow (which pyscreeze depends on) doesn't support currently.) Please install this module to enable the function you tried to call.
+2025-03-06 11:43:34,132 - INFO - Zoom Meeting Scheduler is running...
+2025-03-06 11:43:34,132 - DEBUG - Scheduling meetings for Thursday: {'link': 'https://zoom.us/j/96398049475', 'join_time': '09:00', 'break_start': '12:30', 'break_end': '13:30', 'leave_time': '15:45'}
+2025-03-06 11:43:34,132 - INFO - Scheduled all Zoom actions for Thursday
+2025-03-06 12:00:00,346 - DEBUG - Running job Job(interval=1, unit=days, do=leave_meeting, args=(), kwargs={})
+2025-03-06 12:00:00,348 - INFO - Attempting to leave meeting at 12:00...
+2025-03-06 12:00:00,371 - DEBUG - Zoom is running.
+2025-03-06 12:00:00,371 - ERROR - Error leaving meeting: module 'pyautogui' has no attribute 'getWindowsWithTitle'
+2025-03-06 12:30:00,168 - DEBUG - Running job Job(interval=1, unit=days, do=leave_meeting, args=(), kwargs={})
+2025-03-06 12:30:00,169 - INFO - Attempting to leave meeting at 12:30...
+2025-03-06 12:30:00,205 - DEBUG - Zoom is running.
+2025-03-06 12:30:00,205 - ERROR - Error leaving meeting: module 'pyautogui' has no attribute 'getWindowsWithTitle'
+2025-03-06 13:00:00,028 - DEBUG - Running job Job(interval=1, unit=days, do=join_meeting, args=('https://zoom.us/j/96398049475',), kwargs={})
+2025-03-06 13:00:00,029 - INFO - Attempting to join meeting at 13:00 with link: https://zoom.us/j/96398049475
+2025-03-06 13:00:00,030 - DEBUG - Opening Google Chrome...
+2025-03-06 13:00:15,196 - DEBUG - Waiting for Zoom to open...
+2025-03-06 13:00:15,226 - DEBUG - Zoom is running.
+2025-03-06 13:00:15,226 - DEBUG - Focusing on Zoom window...
+2025-03-06 13:00:17,373 - DEBUG - Locating Join button...
+2025-03-06 13:00:17,373 - ERROR - Error joining meeting: PyAutoGUI was unable to import pyscreeze. (This is likely because you're running a version of Python that Pillow (which pyscreeze depends on) doesn't support currently.) Please install this module to enable the function you tried to call.
+nohup: zoom_scheduler.py.sh: No such file or directory
+2025-03-06 13:27:50,024 - INFO - Zoom Meeting Scheduler is running...
+2025-03-06 13:27:50,024 - DEBUG - Scheduling meetings for Thursday: {'link': 'https://zoom.us/j/96398049475', 'join_time': '09:00', 'break_start': '12:30', 'break_end': '13:30', 'leave_time': '15:45'}
+2025-03-06 13:27:50,024 - INFO - Scheduled all Zoom actions for Thursday
+2025-03-06 13:30:00,082 - DEBUG - Running job Job(interval=1, unit=days, do=join_meeting, args=('https://zoom.us/j/96398049475',), kwargs={})
+2025-03-06 13:30:00,083 - INFO - Attempting to join meeting at 13:30 with link: https://zoom.us/j/96398049475
+2025-03-06 13:30:00,083 - DEBUG - Opening Google Chrome...
+115:116: syntax error: Expected end of line, etc. but found “"”. (-2741)
+2025-03-06 13:30:00,501 - DEBUG - Running job Job(interval=1, unit=days, do=join_meeting, args=('https://zoom.us/j/96398049475',), kwargs={})
+2025-03-06 13:30:00,502 - INFO - Attempting to join meeting at 13:30 with link: https://zoom.us/j/96398049475
+2025-03-06 13:30:00,502 - DEBUG - Opening Google Chrome...
+2025-03-06 13:30:15,327 - DEBUG - Waiting for Zoom to open...
+2025-03-06 13:30:15,354 - DEBUG - Zoom is running.
+2025-03-06 13:30:15,355 - DEBUG - Focusing on Zoom window...
+2025-03-06 13:30:15,681 - DEBUG - Waiting for Zoom to open...
+2025-03-06 13:30:15,702 - DEBUG - Zoom is running.
+2025-03-06 13:30:15,702 - DEBUG - Focusing on Zoom window...
+2025-03-06 13:30:17,892 - DEBUG - Locating Join button...
+2025-03-06 13:30:17,892 - ERROR - Error joining meeting: PyAutoGUI was unable to import pyscreeze. (This is likely because you're running a version of Python that Pillow (which pyscreeze depends on) doesn't support currently.) Please install this module to enable the function you tried to call.
+2025-03-06 15:45:00,461 - DEBUG - Running job Job(interval=1, unit=days, do=leave_meeting, args=(), kwargs={})
+2025-03-06 15:45:00,461 - INFO - Attempting to leave meeting at 15:45...
+2025-03-06 15:45:00,484 - DEBUG - Zoom is running.
+2025-03-06 15:45:00,485 - ERROR - Error leaving meeting: module 'pyautogui' has no attribute 'getWindowsWithTitle'
+2025-03-07 09:00:40,953 - DEBUG - Running job Job(interval=1, unit=days, do=join_meeting, args=('https://zoom.us/j/96398049475',), kwargs={})
+2025-03-07 09:00:40,954 - INFO - Attempting to join meeting at 09:00 with link: https://zoom.us/j/96398049475
+2025-03-07 09:00:40,954 - DEBUG - Opening Google Chrome...
+2025-03-07 09:22:03,245 - DEBUG - Waiting for Zoom to open...
+2025-03-07 09:22:03,263 - DEBUG - Zoom is running.
+2025-03-07 09:22:03,263 - DEBUG - Focusing on Zoom window...
+2025-03-07 09:39:05,318 - DEBUG - Locating Join button...
+2025-03-07 09:39:05,318 - ERROR - Error joining meeting: PyAutoGUI was unable to import pyscreeze. (This is likely because you're running a version of Python that Pillow (which pyscreeze depends on) doesn't support currently.) Please install this module to enable the function you tried to call.
+2025-03-07 12:30:00,335 - DEBUG - Running job Job(interval=1, unit=days, do=leave_meeting, args=(), kwargs={})
+2025-03-07 12:30:00,338 - INFO - Attempting to leave meeting at 12:30...
+2025-03-07 12:30:00,359 - DEBUG - Zoom is running.
+2025-03-07 12:30:00,359 - ERROR - Error leaving meeting: module 'pyautogui' has no attribute 'getWindowsWithTitle'
+2025-03-07 13:30:00,647 - DEBUG - Running job Job(interval=1, unit=days, do=join_meeting, args=('https://zoom.us/j/96398049475',), kwargs={})
+2025-03-07 13:30:00,649 - INFO - Attempting to join meeting at 13:30 with link: https://zoom.us/j/96398049475
+2025-03-07 13:30:00,649 - DEBUG - Opening Google Chrome...
+2025-03-07 13:30:15,800 - DEBUG - Waiting for Zoom to open...
+2025-03-07 13:30:15,820 - DEBUG - Zoom is running.
+2025-03-07 13:30:15,821 - DEBUG - Focusing on Zoom window...
+2025-03-07 13:30:17,967 - DEBUG - Locating Join button...
+2025-03-07 13:30:17,968 - ERROR - Error joining meeting: PyAutoGUI was unable to import pyscreeze. (This is likely because you're running a version of Python that Pillow (which pyscreeze depends on) doesn't support currently.) Please install this module to enable the function you tried to call.
+2025-03-07 15:45:00,346 - DEBUG - Running job Job(interval=1, unit=days, do=leave_meeting, args=(), kwargs={})
+2025-03-07 15:45:00,347 - INFO - Attempting to leave meeting at 15:45...
+2025-03-07 15:45:00,363 - DEBUG - Zoom is running.
+2025-03-07 15:45:00,363 - ERROR - Error leaving meeting: module 'pyautogui' has no attribute 'getWindowsWithTitle'
+Traceback (most recent call last):
+  File "/Users/NaomiLittlejohn/Documents/zoom-project/zoom_scheduler.py", line 1, in <module>
+    import pyautogui
+ModuleNotFoundError: No module named 'pyautogui'
+Traceback (most recent call last):
+  File "/Users/NaomiLittlejohn/Documents/zoom-project/zoom_scheduler.py", line 1, in <module>
+    import pyautogui
+ModuleNotFoundError: No module named 'pyautogui'
+2025-03-10 21:23:03,759 - INFO - Zoom Meeting Scheduler is running...
+2025-03-10 21:23:03,760 - DEBUG - Scheduling meetings for Monday: {'link': 'https://zoom.us/j/96398049475', 'join_time': '21:08', 'break_start': '21:09', 'break_end': '21:10', 'leave_time': '21:11'}
+2025-03-10 21:23:03,761 - INFO - Scheduled all Zoom actions for Monday
+2025-03-11 21:16:42,096 - DEBUG - Running job Job(interval=1, unit=days, do=join_meeting, args=('https://zoom.us/j/96398049475',), kwargs={})
+2025-03-11 21:16:42,098 - INFO - Attempting to join meeting at 21:16 with link: https://zoom.us/j/96398049475
+2025-03-11 21:16:42,098 - DEBUG - Opening Google Chrome...
+2025-03-11 21:17:04,271 - DEBUG - Waiting for Zoom to open...
+2025-03-11 21:17:04,320 - DEBUG - Zoom is running.
+2025-03-11 21:17:04,320 - DEBUG - Focusing on Zoom window...
+2025-03-11 21:17:06,530 - DEBUG - Locating Join button...
+2025-03-11 21:17:07,577 - DEBUG - STREAM b'IHDR' 16 13
+2025-03-11 21:17:07,577 - DEBUG - STREAM b'iCCP' 41 3134
+2025-03-11 21:17:07,577 - DEBUG - iCCP profile name b'ICC Profile'
+2025-03-11 21:17:07,578 - DEBUG - Compression method 0
+2025-03-11 21:17:07,578 - DEBUG - STREAM b'eXIf' 3187 56
+2025-03-11 21:17:07,578 - DEBUG - STREAM b'IDAT' 3255 16384
+2025-03-11 21:17:07,616 - ERROR - Error joining meeting: The confidence keyword argument is only available if OpenCV is installed.
+2025-03-11 21:17:07,617 - DEBUG - Running job Job(interval=1, unit=days, do=leave_meeting, args=(), kwargs={})
+2025-03-11 21:17:07,617 - INFO - Attempting to leave meeting at 21:17...
+2025-03-11 21:17:07,634 - DEBUG - Zoom is running.
+2025-03-11 21:17:07,634 - ERROR - Error leaving meeting: module 'pyautogui' has no attribute 'getWindowsWithTitle'
+2025-03-11 21:17:07,634 - DEBUG - Running job Job(interval=1, unit=days, do=join_meeting, args=('https://zoom.us/j/96398049475',), kwargs={})
+2025-03-11 21:17:07,634 - INFO - Attempting to join meeting at 21:17 with link: https://zoom.us/j/96398049475
+2025-03-11 21:17:07,634 - DEBUG - Opening Google Chrome...
+2025-03-11 21:17:29,740 - DEBUG - Waiting for Zoom to open...
+2025-03-11 21:17:29,773 - DEBUG - Zoom is running.
+2025-03-11 21:17:29,773 - DEBUG - Focusing on Zoom window...
+2025-03-11 21:17:31,943 - DEBUG - Locating Join button...
+2025-03-11 21:17:32,102 - DEBUG - STREAM b'IHDR' 16 13
+2025-03-11 21:17:32,102 - DEBUG - STREAM b'iCCP' 41 3134
+2025-03-11 21:17:32,102 - DEBUG - iCCP profile name b'ICC Profile'
+2025-03-11 21:17:32,102 - DEBUG - Compression method 0
+2025-03-11 21:17:32,102 - DEBUG - STREAM b'eXIf' 3187 56
+2025-03-11 21:17:32,102 - DEBUG - STREAM b'IDAT' 3255 16384
+2025-03-11 21:17:32,118 - ERROR - Error joining meeting: The confidence keyword argument is only available if OpenCV is installed.
+2025-03-11 21:17:32,118 - DEBUG - Running job Job(interval=1, unit=days, do=leave_meeting, args=(), kwargs={})
+2025-03-11 21:17:32,118 - INFO - Attempting to leave meeting at 21:17...
+2025-03-11 21:17:32,128 - DEBUG - Zoom is running.
+2025-03-11 21:17:32,128 - ERROR - Error leaving meeting: module 'pyautogui' has no attribute 'getWindowsWithTitle'
+2025-03-12 21:08:00,627 - DEBUG - Running job Job(interval=1, unit=days, do=join_meeting, args=('https://zoom.us/j/96398049475',), kwargs={})
+2025-03-12 21:08:00,629 - INFO - Attempting to join meeting at 21:08 with link: https://zoom.us/j/96398049475
+2025-03-12 21:08:00,629 - DEBUG - Opening Google Chrome...
+2025-03-12 21:08:20,792 - DEBUG - Waiting for Zoom to open...
+2025-03-12 21:08:20,829 - DEBUG - Zoom is running.
+2025-03-12 21:08:20,829 - DEBUG - Focusing on Zoom window...
+2025-03-12 21:08:23,000 - DEBUG - Locating Join button...
+2025-03-12 21:08:23,148 - DEBUG - STREAM b'IHDR' 16 13
+2025-03-12 21:08:23,148 - DEBUG - STREAM b'iCCP' 41 3134
+2025-03-12 21:08:23,148 - DEBUG - iCCP profile name b'ICC Profile'
+2025-03-12 21:08:23,148 - DEBUG - Compression method 0
+2025-03-12 21:08:23,148 - DEBUG - STREAM b'eXIf' 3187 56
+2025-03-12 21:08:23,148 - DEBUG - STREAM b'IDAT' 3255 16384
+2025-03-12 21:08:23,163 - ERROR - Error joining meeting: The confidence keyword argument is only available if OpenCV is installed.
+2025-03-12 21:09:00,436 - DEBUG - Running job Job(interval=1, unit=days, do=leave_meeting, args=(), kwargs={})
+2025-03-12 21:09:00,437 - INFO - Attempting to leave meeting at 21:09...
+2025-03-12 21:09:00,473 - DEBUG - Zoom is running.
+2025-03-12 21:09:00,474 - ERROR - Error leaving meeting: module 'pyautogui' has no attribute 'getWindowsWithTitle'
+2025-03-12 21:10:00,878 - DEBUG - Running job Job(interval=1, unit=days, do=join_meeting, args=('https://zoom.us/j/96398049475',), kwargs={})
+2025-03-12 21:10:00,878 - INFO - Attempting to join meeting at 21:10 with link: https://zoom.us/j/96398049475
+2025-03-12 21:10:00,879 - DEBUG - Opening Google Chrome...
+2025-03-12 21:26:11,039 - DEBUG - Waiting for Zoom to open...
+2025-03-12 21:26:11,079 - DEBUG - Zoom is running.
+2025-03-12 21:26:11,079 - DEBUG - Focusing on Zoom window...
+2025-03-12 21:26:13,256 - DEBUG - Locating Join button...
+2025-03-12 21:26:13,408 - DEBUG - STREAM b'IHDR' 16 13
+2025-03-12 21:26:13,408 - DEBUG - STREAM b'iCCP' 41 3134
+2025-03-12 21:26:13,408 - DEBUG - iCCP profile name b'ICC Profile'
+2025-03-12 21:26:13,408 - DEBUG - Compression method 0
+2025-03-12 21:26:13,408 - DEBUG - STREAM b'eXIf' 3187 56
+2025-03-12 21:26:13,408 - DEBUG - STREAM b'IDAT' 3255 16384
+2025-03-12 21:26:13,424 - ERROR - Error joining meeting: The confidence keyword argument is only available if OpenCV is installed.
+2025-03-12 21:26:14,434 - DEBUG - Running job Job(interval=1, unit=days, do=leave_meeting, args=(), kwargs={})
+2025-03-12 21:26:14,434 - INFO - Attempting to leave meeting at 21:26...
+2025-03-12 21:26:14,463 - DEBUG - Zoom is running.
+2025-03-12 21:26:14,464 - ERROR - Error leaving meeting: module 'pyautogui' has no attribute 'getWindowsWithTitle'
+2025-03-13 21:11:22,923 - DEBUG - Running job Job(interval=1, unit=days, do=join_meeting, args=('https://zoom.us/j/96398049475',), kwargs={})
+2025-03-13 21:11:22,924 - INFO - Attempting to join meeting at 21:11 with link: https://zoom.us/j/96398049475
+2025-03-13 21:11:22,925 - DEBUG - Opening Google Chrome...
+2025-03-13 21:11:45,218 - DEBUG - Waiting for Zoom to open...
+2025-03-13 21:11:45,260 - DEBUG - Zoom is running.
+2025-03-13 21:11:45,260 - DEBUG - Focusing on Zoom window...
+2025-03-13 21:11:47,438 - DEBUG - Locating Join button...
+2025-03-13 21:11:47,592 - DEBUG - STREAM b'IHDR' 16 13
+2025-03-13 21:11:47,592 - DEBUG - STREAM b'iCCP' 41 3134
+2025-03-13 21:11:47,592 - DEBUG - iCCP profile name b'ICC Profile'
+2025-03-13 21:11:47,592 - DEBUG - Compression method 0
+2025-03-13 21:11:47,592 - DEBUG - STREAM b'eXIf' 3187 56
+2025-03-13 21:11:47,592 - DEBUG - STREAM b'IDAT' 3255 16384
+2025-03-13 21:11:47,607 - ERROR - Error joining meeting: The confidence keyword argument is only available if OpenCV is installed.
+2025-03-13 21:11:47,607 - DEBUG - Running job Job(interval=1, unit=days, do=leave_meeting, args=(), kwargs={})
+2025-03-13 21:11:47,607 - INFO - Attempting to leave meeting at 21:11...
+2025-03-13 21:11:47,616 - DEBUG - Zoom is running.
+2025-03-13 21:11:47,616 - ERROR - Error leaving meeting: module 'pyautogui' has no attribute 'getWindowsWithTitle'
+2025-03-13 21:11:47,616 - DEBUG - Running job Job(interval=1, unit=days, do=join_meeting, args=('https://zoom.us/j/96398049475',), kwargs={})
+2025-03-13 21:11:47,616 - INFO - Attempting to join meeting at 21:11 with link: https://zoom.us/j/96398049475
+2025-03-13 21:11:47,616 - DEBUG - Opening Google Chrome...
+2025-03-13 21:12:09,719 - DEBUG - Waiting for Zoom to open...
+2025-03-13 21:12:09,757 - DEBUG - Zoom is running.
+2025-03-13 21:12:09,757 - DEBUG - Focusing on Zoom window...
+2025-03-13 21:12:11,928 - DEBUG - Locating Join button...
+2025-03-13 21:12:12,089 - DEBUG - STREAM b'IHDR' 16 13
+2025-03-13 21:12:12,089 - DEBUG - STREAM b'iCCP' 41 3134
+2025-03-13 21:12:12,089 - DEBUG - iCCP profile name b'ICC Profile'
+2025-03-13 21:12:12,089 - DEBUG - Compression method 0
+2025-03-13 21:12:12,089 - DEBUG - STREAM b'eXIf' 3187 56
+2025-03-13 21:12:12,089 - DEBUG - STREAM b'IDAT' 3255 16384
+2025-03-13 21:12:12,104 - ERROR - Error joining meeting: The confidence keyword argument is only available if OpenCV is installed.
+2025-03-13 21:12:12,104 - DEBUG - Running job Job(interval=1, unit=days, do=leave_meeting, args=(), kwargs={})
+2025-03-13 21:12:12,104 - INFO - Attempting to leave meeting at 21:12...
+2025-03-13 21:12:12,114 - DEBUG - Zoom is running.
+2025-03-13 21:12:12,114 - ERROR - Error leaving meeting: module 'pyautogui' has no attribute 'getWindowsWithTitle'
+2025-03-14 21:24:33,022 - DEBUG - Running job Job(interval=1, unit=days, do=join_meeting, args=('https://zoom.us/j/96398049475',), kwargs={})
+2025-03-14 21:24:33,023 - INFO - Attempting to join meeting at 21:24 with link: https://zoom.us/j/96398049475
+2025-03-14 21:24:33,023 - DEBUG - Opening Google Chrome...
+2025-03-14 21:24:55,177 - DEBUG - Waiting for Zoom to open...
+2025-03-14 21:24:55,218 - DEBUG - Zoom is running.
+2025-03-14 21:24:55,218 - DEBUG - Focusing on Zoom window...
+2025-03-14 21:24:57,395 - DEBUG - Locating Join button...
+2025-03-14 21:24:57,545 - DEBUG - STREAM b'IHDR' 16 13
+2025-03-14 21:24:57,545 - DEBUG - STREAM b'iCCP' 41 3134
+2025-03-14 21:24:57,545 - DEBUG - iCCP profile name b'ICC Profile'
+2025-03-14 21:24:57,545 - DEBUG - Compression method 0
+2025-03-14 21:24:57,546 - DEBUG - STREAM b'eXIf' 3187 56
+2025-03-14 21:24:57,546 - DEBUG - STREAM b'IDAT' 3255 16384
+2025-03-14 21:24:57,560 - ERROR - Error joining meeting: The confidence keyword argument is only available if OpenCV is installed.
+2025-03-14 21:24:57,560 - DEBUG - Running job Job(interval=1, unit=days, do=leave_meeting, args=(), kwargs={})
+2025-03-14 21:24:57,560 - INFO - Attempting to leave meeting at 21:24...
+2025-03-14 21:24:57,569 - DEBUG - Zoom is running.
+2025-03-14 21:24:57,569 - ERROR - Error leaving meeting: module 'pyautogui' has no attribute 'getWindowsWithTitle'
+2025-03-14 21:24:57,570 - DEBUG - Running job Job(interval=1, unit=days, do=join_meeting, args=('https://zoom.us/j/96398049475',), kwargs={})
+2025-03-14 21:24:57,570 - INFO - Attempting to join meeting at 21:24 with link: https://zoom.us/j/96398049475
+2025-03-14 21:24:57,570 - DEBUG - Opening Google Chrome...
+2025-03-14 21:25:19,668 - DEBUG - Waiting for Zoom to open...
+2025-03-14 21:25:19,706 - DEBUG - Zoom is running.
+2025-03-14 21:25:19,707 - DEBUG - Focusing on Zoom window...
+2025-03-14 21:25:21,882 - DEBUG - Locating Join button...
+2025-03-14 21:25:22,036 - DEBUG - STREAM b'IHDR' 16 13
+2025-03-14 21:25:22,037 - DEBUG - STREAM b'iCCP' 41 3134
+2025-03-14 21:25:22,037 - DEBUG - iCCP profile name b'ICC Profile'
+2025-03-14 21:25:22,037 - DEBUG - Compression method 0
+2025-03-14 21:25:22,037 - DEBUG - STREAM b'eXIf' 3187 56
+2025-03-14 21:25:22,037 - DEBUG - STREAM b'IDAT' 3255 16384
+2025-03-14 21:25:22,052 - ERROR - Error joining meeting: The confidence keyword argument is only available if OpenCV is installed.
+2025-03-14 21:25:22,052 - DEBUG - Running job Job(interval=1, unit=days, do=leave_meeting, args=(), kwargs={})
+2025-03-14 21:25:22,052 - INFO - Attempting to leave meeting at 21:25...
+2025-03-14 21:25:22,061 - DEBUG - Zoom is running.
+2025-03-14 21:25:22,061 - ERROR - Error leaving meeting: module 'pyautogui' has no attribute 'getWindowsWithTitle'
+2025-03-15 21:23:53,835 - DEBUG - Running job Job(interval=1, unit=days, do=join_meeting, args=('https://zoom.us/j/96398049475',), kwargs={})
+2025-03-15 21:23:53,877 - INFO - Attempting to join meeting at 21:23 with link: https://zoom.us/j/96398049475
+2025-03-15 21:23:53,877 - DEBUG - Opening Google Chrome...
+2025-03-15 21:24:16,036 - DEBUG - Waiting for Zoom to open...
+2025-03-15 21:24:16,080 - DEBUG - Zoom is running.
+2025-03-15 21:24:16,080 - DEBUG - Focusing on Zoom window...
+2025-03-15 21:24:18,252 - DEBUG - Locating Join button...
+2025-03-15 21:24:18,413 - DEBUG - STREAM b'IHDR' 16 13
+2025-03-15 21:24:18,414 - DEBUG - STREAM b'iCCP' 41 3134
+2025-03-15 21:24:18,414 - DEBUG - iCCP profile name b'ICC Profile'
+2025-03-15 21:24:18,414 - DEBUG - Compression method 0
+2025-03-15 21:24:18,414 - DEBUG - STREAM b'eXIf' 3187 56
+2025-03-15 21:24:18,414 - DEBUG - STREAM b'IDAT' 3255 16384
+2025-03-15 21:24:18,428 - ERROR - Error joining meeting: The confidence keyword argument is only available if OpenCV is installed.
+2025-03-15 21:24:18,428 - DEBUG - Running job Job(interval=1, unit=days, do=leave_meeting, args=(), kwargs={})
+2025-03-15 21:24:18,428 - INFO - Attempting to leave meeting at 21:24...
+2025-03-15 21:24:18,438 - DEBUG - Zoom is running.
+2025-03-15 21:24:18,438 - ERROR - Error leaving meeting: module 'pyautogui' has no attribute 'getWindowsWithTitle'
+2025-03-15 21:24:18,438 - DEBUG - Running job Job(interval=1, unit=days, do=join_meeting, args=('https://zoom.us/j/96398049475',), kwargs={})
+2025-03-15 21:24:18,438 - INFO - Attempting to join meeting at 21:24 with link: https://zoom.us/j/96398049475
+2025-03-15 21:24:18,438 - DEBUG - Opening Google Chrome...
+2025-03-15 21:24:40,539 - DEBUG - Waiting for Zoom to open...
+2025-03-15 21:24:40,580 - DEBUG - Zoom is running.
+2025-03-15 21:24:40,580 - DEBUG - Focusing on Zoom window...
+2025-03-15 21:24:42,751 - DEBUG - Locating Join button...
+2025-03-15 21:24:42,908 - DEBUG - STREAM b'IHDR' 16 13
+2025-03-15 21:24:42,909 - DEBUG - STREAM b'iCCP' 41 3134
+2025-03-15 21:24:42,909 - DEBUG - iCCP profile name b'ICC Profile'
+2025-03-15 21:24:42,909 - DEBUG - Compression method 0
+2025-03-15 21:24:42,909 - DEBUG - STREAM b'eXIf' 3187 56
+2025-03-15 21:24:42,909 - DEBUG - STREAM b'IDAT' 3255 16384
+2025-03-15 21:24:42,923 - ERROR - Error joining meeting: The confidence keyword argument is only available if OpenCV is installed.
+2025-03-15 21:24:42,924 - DEBUG - Running job Job(interval=1, unit=days, do=leave_meeting, args=(), kwargs={})
+2025-03-15 21:24:42,924 - INFO - Attempting to leave meeting at 21:24...
+2025-03-15 21:24:42,933 - DEBUG - Zoom is running.
+2025-03-15 21:24:42,933 - ERROR - Error leaving meeting: module 'pyautogui' has no attribute 'getWindowsWithTitle'
+2025-03-16 21:08:51,141 - DEBUG - Running job Job(interval=1, unit=days, do=join_meeting, args=('https://zoom.us/j/96398049475',), kwargs={})
+2025-03-16 21:08:51,142 - INFO - Attempting to join meeting at 21:08 with link: https://zoom.us/j/96398049475
+2025-03-16 21:08:51,142 - DEBUG - Opening Google Chrome...
+2025-03-16 21:09:13,300 - DEBUG - Waiting for Zoom to open...
+2025-03-16 21:09:13,346 - DEBUG - Zoom is running.
+2025-03-16 21:09:13,346 - DEBUG - Focusing on Zoom window...
+2025-03-16 21:09:15,527 - DEBUG - Locating Join button...
+2025-03-16 21:09:15,679 - DEBUG - STREAM b'IHDR' 16 13
+2025-03-16 21:09:15,679 - DEBUG - STREAM b'iCCP' 41 3134
+2025-03-16 21:09:15,679 - DEBUG - iCCP profile name b'ICC Profile'
+2025-03-16 21:09:15,679 - DEBUG - Compression method 0
+2025-03-16 21:09:15,679 - DEBUG - STREAM b'eXIf' 3187 56
+2025-03-16 21:09:15,679 - DEBUG - STREAM b'IDAT' 3255 16384
+2025-03-16 21:09:15,694 - ERROR - Error joining meeting: The confidence keyword argument is only available if OpenCV is installed.
+2025-03-16 21:09:16,704 - DEBUG - Running job Job(interval=1, unit=days, do=leave_meeting, args=(), kwargs={})
+2025-03-16 21:09:16,705 - INFO - Attempting to leave meeting at 21:09...
+2025-03-16 21:09:16,746 - DEBUG - Zoom is running.
+2025-03-16 21:09:16,747 - ERROR - Error leaving meeting: module 'pyautogui' has no attribute 'getWindowsWithTitle'
+2025-03-16 21:10:00,054 - DEBUG - Running job Job(interval=1, unit=days, do=join_meeting, args=('https://zoom.us/j/96398049475',), kwargs={})
+2025-03-16 21:10:00,055 - INFO - Attempting to join meeting at 21:10 with link: https://zoom.us/j/96398049475
+2025-03-16 21:10:00,055 - DEBUG - Opening Google Chrome...
+2025-03-16 21:10:22,208 - DEBUG - Waiting for Zoom to open...
+2025-03-16 21:10:22,247 - DEBUG - Zoom is running.
+2025-03-16 21:10:22,247 - DEBUG - Focusing on Zoom window...
+2025-03-16 21:10:24,421 - DEBUG - Locating Join button...
+2025-03-16 21:10:24,579 - DEBUG - STREAM b'IHDR' 16 13
+2025-03-16 21:10:24,579 - DEBUG - STREAM b'iCCP' 41 3134
+2025-03-16 21:10:24,579 - DEBUG - iCCP profile name b'ICC Profile'
+2025-03-16 21:10:24,579 - DEBUG - Compression method 0
+2025-03-16 21:10:24,579 - DEBUG - STREAM b'eXIf' 3187 56
+2025-03-16 21:10:24,579 - DEBUG - STREAM b'IDAT' 3255 16384
+2025-03-16 21:10:24,594 - ERROR - Error joining meeting: The confidence keyword argument is only available if OpenCV is installed.
+2025-03-16 21:11:00,843 - DEBUG - Running job Job(interval=1, unit=days, do=leave_meeting, args=(), kwargs={})
+2025-03-16 21:11:00,845 - INFO - Attempting to leave meeting at 21:11...
+2025-03-16 21:11:00,888 - DEBUG - Zoom is running.
+2025-03-16 21:11:00,888 - ERROR - Error leaving meeting: module 'pyautogui' has no attribute 'getWindowsWithTitle'
+2025-03-17 21:12:37,905 - DEBUG - Running job Job(interval=1, unit=days, do=join_meeting, args=('https://zoom.us/j/96398049475',), kwargs={})
+2025-03-17 21:12:37,905 - INFO - Attempting to join meeting at 21:12 with link: https://zoom.us/j/96398049475
+2025-03-17 21:12:37,905 - DEBUG - Opening Google Chrome...
+2025-03-17 21:13:00,073 - DEBUG - Waiting for Zoom to open...
+2025-03-17 21:13:00,098 - DEBUG - Zoom is running.
+2025-03-17 21:13:00,099 - DEBUG - Focusing on Zoom window...
+2025-03-17 21:13:02,263 - DEBUG - Locating Join button...
+2025-03-17 21:13:02,367 - DEBUG - STREAM b'IHDR' 16 13
+2025-03-17 21:13:02,367 - DEBUG - STREAM b'iCCP' 41 3134
+2025-03-17 21:13:02,367 - DEBUG - iCCP profile name b'ICC Profile'
+2025-03-17 21:13:02,367 - DEBUG - Compression method 0
+2025-03-17 21:13:02,367 - DEBUG - STREAM b'eXIf' 3187 56
+2025-03-17 21:13:02,367 - DEBUG - STREAM b'IDAT' 3255 16384
+2025-03-17 21:13:02,382 - ERROR - Error joining meeting: The confidence keyword argument is only available if OpenCV is installed.
+2025-03-17 21:13:02,382 - DEBUG - Running job Job(interval=1, unit=days, do=leave_meeting, args=(), kwargs={})
+2025-03-17 21:13:02,382 - INFO - Attempting to leave meeting at 21:13...
+2025-03-17 21:13:02,393 - DEBUG - Zoom is running.
+2025-03-17 21:13:02,393 - ERROR - Error leaving meeting: module 'pyautogui' has no attribute 'getWindowsWithTitle'
+2025-03-17 21:13:02,393 - DEBUG - Running job Job(interval=1, unit=days, do=join_meeting, args=('https://zoom.us/j/96398049475',), kwargs={})
+2025-03-17 21:13:02,393 - INFO - Attempting to join meeting at 21:13 with link: https://zoom.us/j/96398049475
+2025-03-17 21:13:02,393 - DEBUG - Opening Google Chrome...
+2025-03-17 21:13:24,486 - DEBUG - Waiting for Zoom to open...
+2025-03-17 21:13:24,527 - DEBUG - Zoom is running.
+2025-03-17 21:13:24,528 - DEBUG - Focusing on Zoom window...
+2025-03-17 21:13:26,690 - DEBUG - Locating Join button...
+2025-03-17 21:13:26,833 - DEBUG - STREAM b'IHDR' 16 13
+2025-03-17 21:13:26,833 - DEBUG - STREAM b'iCCP' 41 3134
+2025-03-17 21:13:26,833 - DEBUG - iCCP profile name b'ICC Profile'
+2025-03-17 21:13:26,833 - DEBUG - Compression method 0
+2025-03-17 21:13:26,833 - DEBUG - STREAM b'eXIf' 3187 56
+2025-03-17 21:13:26,833 - DEBUG - STREAM b'IDAT' 3255 16384
+2025-03-17 21:13:26,848 - ERROR - Error joining meeting: The confidence keyword argument is only available if OpenCV is installed.
+2025-03-17 21:13:26,848 - DEBUG - Running job Job(interval=1, unit=days, do=leave_meeting, args=(), kwargs={})
+2025-03-17 21:13:26,848 - INFO - Attempting to leave meeting at 21:13...
+2025-03-17 21:13:26,858 - DEBUG - Zoom is running.
+2025-03-17 21:13:26,858 - ERROR - Error leaving meeting: module 'pyautogui' has no attribute 'getWindowsWithTitle'
+2025-03-18 21:16:03,869 - DEBUG - Running job Job(interval=1, unit=days, do=join_meeting, args=('https://zoom.us/j/96398049475',), kwargs={})
+2025-03-18 21:16:03,872 - INFO - Attempting to join meeting at 21:16 with link: https://zoom.us/j/96398049475
+2025-03-18 21:16:03,872 - DEBUG - Opening Google Chrome...
+2025-03-18 21:16:26,063 - DEBUG - Waiting for Zoom to open...
+2025-03-18 21:16:26,103 - DEBUG - Zoom is running.
+2025-03-18 21:16:26,103 - DEBUG - Focusing on Zoom window...
+2025-03-18 21:16:28,271 - DEBUG - Locating Join button...
+2025-03-18 21:16:28,419 - DEBUG - STREAM b'IHDR' 16 13
+2025-03-18 21:16:28,419 - DEBUG - STREAM b'iCCP' 41 3134
+2025-03-18 21:16:28,419 - DEBUG - iCCP profile name b'ICC Profile'
+2025-03-18 21:16:28,419 - DEBUG - Compression method 0
+2025-03-18 21:16:28,420 - DEBUG - STREAM b'eXIf' 3187 56
+2025-03-18 21:16:28,420 - DEBUG - STREAM b'IDAT' 3255 16384
+2025-03-18 21:16:28,434 - ERROR - Error joining meeting: The confidence keyword argument is only available if OpenCV is installed.
+2025-03-18 21:16:28,434 - DEBUG - Running job Job(interval=1, unit=days, do=leave_meeting, args=(), kwargs={})
+2025-03-18 21:16:28,434 - INFO - Attempting to leave meeting at 21:16...
+2025-03-18 21:16:28,445 - DEBUG - Zoom is running.
+2025-03-18 21:16:28,445 - ERROR - Error leaving meeting: module 'pyautogui' has no attribute 'getWindowsWithTitle'
+2025-03-18 21:16:28,445 - DEBUG - Running job Job(interval=1, unit=days, do=join_meeting, args=('https://zoom.us/j/96398049475',), kwargs={})
+2025-03-18 21:16:28,445 - INFO - Attempting to join meeting at 21:16 with link: https://zoom.us/j/96398049475
+2025-03-18 21:16:28,445 - DEBUG - Opening Google Chrome...
+2025-03-18 21:16:50,544 - DEBUG - Waiting for Zoom to open...
+2025-03-18 21:16:50,586 - DEBUG - Zoom is running.
+2025-03-18 21:16:50,586 - DEBUG - Focusing on Zoom window...
+2025-03-18 21:16:52,754 - DEBUG - Locating Join button...
+2025-03-18 21:16:52,908 - DEBUG - STREAM b'IHDR' 16 13
+2025-03-18 21:16:52,908 - DEBUG - STREAM b'iCCP' 41 3134
+2025-03-18 21:16:52,908 - DEBUG - iCCP profile name b'ICC Profile'
+2025-03-18 21:16:52,908 - DEBUG - Compression method 0
+2025-03-18 21:16:52,908 - DEBUG - STREAM b'eXIf' 3187 56
+2025-03-18 21:16:52,908 - DEBUG - STREAM b'IDAT' 3255 16384
+2025-03-18 21:16:52,922 - ERROR - Error joining meeting: The confidence keyword argument is only available if OpenCV is installed.
+2025-03-18 21:16:52,923 - DEBUG - Running job Job(interval=1, unit=days, do=leave_meeting, args=(), kwargs={})
+2025-03-18 21:16:52,923 - INFO - Attempting to leave meeting at 21:16...
+2025-03-18 21:16:52,932 - DEBUG - Zoom is running.
+2025-03-18 21:16:52,933 - ERROR - Error leaving meeting: module 'pyautogui' has no attribute 'getWindowsWithTitle'
+2025-03-19 21:08:00,609 - DEBUG - Running job Job(interval=1, unit=days, do=join_meeting, args=('https://zoom.us/j/96398049475',), kwargs={})
+2025-03-19 21:08:00,611 - INFO - Attempting to join meeting at 21:08 with link: https://zoom.us/j/96398049475
+2025-03-19 21:08:00,612 - DEBUG - Opening Google Chrome...
+2025-03-19 21:08:22,765 - DEBUG - Waiting for Zoom to open...
+2025-03-19 21:08:22,806 - DEBUG - Zoom is running.
+2025-03-19 21:08:22,806 - DEBUG - Focusing on Zoom window...
+2025-03-19 21:08:24,983 - DEBUG - Locating Join button...
+2025-03-19 21:08:25,128 - DEBUG - STREAM b'IHDR' 16 13
+2025-03-19 21:08:25,128 - DEBUG - STREAM b'iCCP' 41 3134
+2025-03-19 21:08:25,128 - DEBUG - iCCP profile name b'ICC Profile'
+2025-03-19 21:08:25,128 - DEBUG - Compression method 0
+2025-03-19 21:08:25,128 - DEBUG - STREAM b'eXIf' 3187 56
+2025-03-19 21:08:25,128 - DEBUG - STREAM b'IDAT' 3255 16384
+2025-03-19 21:08:25,143 - ERROR - Error joining meeting: The confidence keyword argument is only available if OpenCV is installed.
+2025-03-19 21:09:00,379 - DEBUG - Running job Job(interval=1, unit=days, do=leave_meeting, args=(), kwargs={})
+2025-03-19 21:09:00,380 - INFO - Attempting to leave meeting at 21:09...
+2025-03-19 21:09:00,416 - DEBUG - Zoom is running.
+2025-03-19 21:09:00,417 - ERROR - Error leaving meeting: module 'pyautogui' has no attribute 'getWindowsWithTitle'
+2025-03-19 21:25:07,504 - DEBUG - Running job Job(interval=1, unit=days, do=join_meeting, args=('https://zoom.us/j/96398049475',), kwargs={})
+2025-03-19 21:25:07,505 - INFO - Attempting to join meeting at 21:25 with link: https://zoom.us/j/96398049475
+2025-03-19 21:25:07,505 - DEBUG - Opening Google Chrome...
+2025-03-19 21:25:29,654 - DEBUG - Waiting for Zoom to open...
+2025-03-19 21:25:29,693 - DEBUG - Zoom is running.
+2025-03-19 21:25:29,694 - DEBUG - Focusing on Zoom window...
+2025-03-19 21:25:31,868 - DEBUG - Locating Join button...
+2025-03-19 21:25:32,029 - DEBUG - STREAM b'IHDR' 16 13
+2025-03-19 21:25:32,029 - DEBUG - STREAM b'iCCP' 41 3134
+2025-03-19 21:25:32,029 - DEBUG - iCCP profile name b'ICC Profile'
+2025-03-19 21:25:32,029 - DEBUG - Compression method 0
+2025-03-19 21:25:32,029 - DEBUG - STREAM b'eXIf' 3187 56
+2025-03-19 21:25:32,029 - DEBUG - STREAM b'IDAT' 3255 16384
+2025-03-19 21:25:32,044 - ERROR - Error joining meeting: The confidence keyword argument is only available if OpenCV is installed.
+2025-03-19 21:25:32,044 - DEBUG - Running job Job(interval=1, unit=days, do=leave_meeting, args=(), kwargs={})
+2025-03-19 21:25:32,044 - INFO - Attempting to leave meeting at 21:25...
+2025-03-19 21:25:32,054 - DEBUG - Zoom is running.
+2025-03-19 21:25:32,054 - ERROR - Error leaving meeting: module 'pyautogui' has no attribute 'getWindowsWithTitle'
+2025-03-20 21:15:15,889 - DEBUG - Running job Job(interval=1, unit=days, do=join_meeting, args=('https://zoom.us/j/96398049475',), kwargs={})
+2025-03-20 21:15:15,891 - INFO - Attempting to join meeting at 21:15 with link: https://zoom.us/j/96398049475
+2025-03-20 21:15:15,891 - DEBUG - Opening Google Chrome...
+2025-03-20 21:15:38,125 - DEBUG - Waiting for Zoom to open...
+2025-03-20 21:15:38,165 - DEBUG - Zoom is running.
+2025-03-20 21:15:38,166 - DEBUG - Focusing on Zoom window...
+2025-03-20 21:15:40,345 - DEBUG - Locating Join button...
+2025-03-20 21:15:40,512 - DEBUG - STREAM b'IHDR' 16 13
+2025-03-20 21:15:40,513 - DEBUG - STREAM b'iCCP' 41 3134
+2025-03-20 21:15:40,513 - DEBUG - iCCP profile name b'ICC Profile'
+2025-03-20 21:15:40,513 - DEBUG - Compression method 0
+2025-03-20 21:15:40,513 - DEBUG - STREAM b'eXIf' 3187 56
+2025-03-20 21:15:40,513 - DEBUG - STREAM b'IDAT' 3255 16384
+2025-03-20 21:15:40,527 - ERROR - Error joining meeting: The confidence keyword argument is only available if OpenCV is installed.
+2025-03-20 21:15:40,527 - DEBUG - Running job Job(interval=1, unit=days, do=leave_meeting, args=(), kwargs={})
+2025-03-20 21:15:40,527 - INFO - Attempting to leave meeting at 21:15...
+2025-03-20 21:15:40,537 - DEBUG - Zoom is running.
+2025-03-20 21:15:40,537 - ERROR - Error leaving meeting: module 'pyautogui' has no attribute 'getWindowsWithTitle'
+2025-03-20 21:15:40,537 - DEBUG - Running job Job(interval=1, unit=days, do=join_meeting, args=('https://zoom.us/j/96398049475',), kwargs={})
+2025-03-20 21:15:40,537 - INFO - Attempting to join meeting at 21:15 with link: https://zoom.us/j/96398049475
+2025-03-20 21:15:40,537 - DEBUG - Opening Google Chrome...
+2025-03-20 21:16:02,640 - DEBUG - Waiting for Zoom to open...
+2025-03-20 21:16:02,681 - DEBUG - Zoom is running.
+2025-03-20 21:16:02,681 - DEBUG - Focusing on Zoom window...
+2025-03-20 21:16:04,850 - DEBUG - Locating Join button...
+2025-03-20 21:16:05,004 - DEBUG - STREAM b'IHDR' 16 13
+2025-03-20 21:16:05,004 - DEBUG - STREAM b'iCCP' 41 3134
+2025-03-20 21:16:05,004 - DEBUG - iCCP profile name b'ICC Profile'
+2025-03-20 21:16:05,004 - DEBUG - Compression method 0
+2025-03-20 21:16:05,004 - DEBUG - STREAM b'eXIf' 3187 56
+2025-03-20 21:16:05,004 - DEBUG - STREAM b'IDAT' 3255 16384
+2025-03-20 21:16:05,019 - ERROR - Error joining meeting: The confidence keyword argument is only available if OpenCV is installed.
+2025-03-20 21:16:05,019 - DEBUG - Running job Job(interval=1, unit=days, do=leave_meeting, args=(), kwargs={})
+2025-03-20 21:16:05,019 - INFO - Attempting to leave meeting at 21:16...
+2025-03-20 21:16:05,029 - DEBUG - Zoom is running.
+2025-03-20 21:16:05,029 - ERROR - Error leaving meeting: module 'pyautogui' has no attribute 'getWindowsWithTitle'
