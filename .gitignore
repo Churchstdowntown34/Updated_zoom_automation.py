@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
+venv/
+.idea/
+.vscode/
+Coding projects/
+My idiots/
+Teams bot/
+zoom-project/
+Mason*
+Zoom_Test.py
+cron_*
+women.json
